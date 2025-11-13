@@ -3,19 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Генератор случайных чисел</title>
+    <title>Тренажёр таблицы умножения</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div class="container">
-        <h1>Генератор случайных чисел</h1>
-        <p class="description">Нажмите кнопку "Пуск" для генерации случайного числа от 1 до 100</p>
+        <h1>Тренажёр таблицы умножения</h1>
 
-        <div class="output-window" id="outputWindow">
-            <div class="placeholder">Здесь появятся случайные числа</div>
+        <div class="settings">
+            <label for="numberSelect">Примеры умножения на:</label>
+            <select id="numberSelect" class="number-select">
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+            </select>
         </div>
 
-        <button class="start-button" id="startButton">Пуск</button>
+        <div class="output-window" id="outputWindow">
+            <div class="placeholder">Выберите число и нажмите "НОВЫЙ ПРИМЕР"</div>
+        </div>
+
+        <button class="start-button" id="startButton">НОВЫЙ ПРИМЕР</button>
     </div>
 
     <script src="js/script.js"></script>
